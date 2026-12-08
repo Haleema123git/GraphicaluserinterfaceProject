@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+log.txt
+accounts.txt
+customers.txt
+sales.txt

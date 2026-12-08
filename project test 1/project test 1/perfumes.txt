@@ -1,0 +1,8 @@
+1|Jasmine|1500|20|0|Floral
+2|Rose|1200|25|0|Floral
+3|Sugar|2500|15|0|Sweet
+4|Musk|1800|15|0|Oriental
+5|Vanilla|1300|30|0|Sweet
+6|Sandalwood|2200|12|0|Woody
+7|Amber|2000|10|0|Oriental
+8|Lavender|1600|22|0|Floral
